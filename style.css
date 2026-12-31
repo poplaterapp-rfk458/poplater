@@ -13,6 +13,7 @@ ul, ol { padding-left: 22px; }
 a { color: var(--bleu); text-underline-offset: 3px; overflow-wrap: anywhere; }
 .grand { font-size: 20px; }
 .version { color: var(--texte2); font-size: 15px; }
+.attente { background: #EFEEFF; border-radius: 12px; padding: 12px 16px; }
 .bouton { display: block; text-align: center; margin: 24px 0 8px; padding: 16px; border-radius: 12px; background: var(--bleu); color: #FFFFFF; font-weight: 700; font-size: 18px; text-decoration: none; }
 footer { max-width: 680px; margin: 0 auto; padding: 16px; color: var(--texte2); font-size: 15px; line-height: 2; border-top: 1px solid var(--bord); }
 footer a { color: var(--texte2); }
